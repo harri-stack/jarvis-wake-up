@@ -4,8 +4,8 @@
 a = Analysis(
     ['wake-up.py'],
     pathex=[],
-    binaries=[],
-    datas=[],
+    binaries=[('C:/Users/harri/AppData/Local/Programs/Python/Python313/Scripts/piper.exe', '.')],
+    datas=[('C:/Users/harri/OneDrive/Desktop/wake-up/en_GB-alan-medium.onnx', '.'), ('C:/Users/harri/OneDrive/Desktop/wake-up/en_GB-alan-medium.onnx.json', '.')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
